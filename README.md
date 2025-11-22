@@ -2,7 +2,7 @@
 
 ## Input
 - Get input In Single Line
-- inpute Range `1` to `9`
+- inpute Range `1` - `9`
 
 # Output 
 - Input Two Value : $$
